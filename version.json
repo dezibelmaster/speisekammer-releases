@@ -1,6 +1,6 @@
 {
-  "version": "2.0",
-  "apk": "Speisekammer-2.0.apk",
-  "size": 31257770,
-  "notes": "Großes Update: gemeinsamer Vorrat, Einkauf einräumen, Mindestbestand, Liste nach Abteilungen, Datum abfotografieren, persönliche Warnungen, Widget und Datensicherung. Bitte beide Handys aktualisieren."
+  "version": "2.1",
+  "apk": "Speisekammer-2.1.apk",
+  "size": 31290678,
+  "notes": "Neue Vorratskammer mit Kacheln, Anzahl und Gesamtmenge. Und per Sprache abbuchen: Mikrofon antippen und z. B. sagen „Ich habe zwei Joghurt und 200 Gramm Mehl verbraucht“."
 }
